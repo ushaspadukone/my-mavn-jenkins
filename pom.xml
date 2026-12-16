@@ -29,6 +29,4 @@
             </plugin>
         </plugins>
     </build>
-    This PLUGIN is used to create Jar for java application
-
 </project>
